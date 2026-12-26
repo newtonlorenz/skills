@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "family-history",
+    "title": "Family History",
+    "when": "Two records disagree. Trace relationships to their sources and keep namesakes separate.",
+    "example": "compare these records"
+  },
+  {
+    "slug": "impact-sprint",
+    "title": "Impact Sprint",
+    "when": "You have spare tokens and a slow project. Find the bottleneck, test a fix and see what it costs.",
+    "example": "audit only"
+  }
+]

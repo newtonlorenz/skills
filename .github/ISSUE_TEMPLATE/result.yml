@@ -1,0 +1,25 @@
+name: Share a result
+description: Show what improved, what surprised you or why you rejected a change.
+title: "[Result] "
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Omit private code, logs, screenshots with identifying details and secrets.
+  - type: input
+    attributes:
+      label: Skill and agent
+      placeholder: Impact Sprint in Codex
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What was the task and what changed?
+      description: Include a small public example or a sanitised prompt if useful.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How did you check the result?
+      description: Include the baseline, outcome, sample size and trade-offs where relevant.
+    validations:
+      required: true

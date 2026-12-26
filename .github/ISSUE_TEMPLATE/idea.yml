@@ -1,0 +1,16 @@
+name: Suggest a skill
+description: Propose a repeatable job for a coding agent.
+title: "[Skill idea] "
+body:
+  - type: textarea
+    attributes:
+      label: What do you keep doing by hand?
+      description: Give one concrete example without private data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How would you check the agent got it right?
+      description: Include what it should leave alone or ask about first.
+    validations:
+      required: true
