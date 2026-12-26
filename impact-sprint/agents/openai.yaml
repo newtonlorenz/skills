@@ -1,0 +1,4 @@
+interface:
+  display_name: "Impact Sprint"
+  short_description: "Turn spare tokens into measured project improvements"
+  default_prompt: "Use $impact-sprint on this project. Check all ten areas, implement the highest-value low-risk local fixes and show me the before and after."
