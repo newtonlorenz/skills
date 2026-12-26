@@ -1,0 +1,11 @@
+{
+  "people": [
+    {"id":"p1","name":"Example A","aliases":["A. Example"],"born":1810},
+    {"id":"p2","name":"Example B","born":1842,"died":1902},
+    {"id":"p3","name":"Example C"}
+  ],
+  "links": [
+    {"from":"p1","to":"p2","role":"biological","status":"probable","citation":"Synthetic register, leaf 4, entry 2. Compare the second household."},
+    {"from":"p3","to":"p2","role":"guardian","status":"supported","citation":"Synthetic guardianship order, page 6, supported by account book, page 3."}
+  ]
+}

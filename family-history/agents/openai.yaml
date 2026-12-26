@@ -1,0 +1,4 @@
+interface:
+  display_name: "Family History"
+  short_description: "Trace relatives and check evidence for family links"
+  default_prompt: "Use $family-history to build a sourced tree from my records and flag uncertain links."

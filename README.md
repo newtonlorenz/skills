@@ -62,3 +62,30 @@ A full run can edit local files. Publishing, merging, deleting data and changing
 | Tests and CI | Which tests catch real bugs? What determines time to green and runner spend? |
 
 Read [all ten investigations](impact-sprint/references/investigations.md). Inspired by [Theo’s original thread](https://x.com/theo/status/2136193752117252340).
+
+## [Family History](family-history/SKILL.md)
+
+Start with family stories, albums or civil records. Build a tree with sources for each relationship and a short list of the records most likely to settle disputed links.
+
+```text
+$family-history Compare the two households in these scans. Build a private tree,
+explain which relationships are uncertain and check the export before sharing.
+```
+
+From the cloned repository, copy the complete folder for your agent.
+
+**Codex**
+
+```sh
+mkdir -p ~/.agents/skills
+cp -R -i family-history ~/.agents/skills/
+```
+
+**Claude Code**
+
+```sh
+mkdir -p ~/.claude/skills
+cp -R -i family-history ~/.claude/skills/
+```
+
+Start a new session and invoke `$family-history` in Codex or `/family-history` in Claude Code. The optional offline viewer supports name and alias search, relationship navigation and citations. The included Python checker tests the structure of a tree. Historical conclusions still need evidence. The skill does not grant permission to publish family records.
